@@ -47,7 +47,7 @@
 
 ```bash
 git clone https://github.com/TankoZ/Virtual-Fruit-Slash-with-Hand-Tracking.git
-cd virtual-fruit-slash
+cd Virtual-Fruit-Slash-with-Hand-Tracking
 ```
 
 ### 2. Install Dependencies
