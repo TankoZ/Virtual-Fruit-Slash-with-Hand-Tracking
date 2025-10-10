@@ -78,8 +78,12 @@ If `pyvirtualcam` is installed, gameplay will stream into a **virtual camera**. 
 ---
 
 ## 🎥 Demo
+![Virtual Fruit Slash Game - overlay and filter](https://github.com/user-attachments/assets/36cd712c-08de-437f-a398-35e4ccda4c05)
+vid 1: Demonstrating Overlay and Filters
 
-*(Add GIF or short gameplay video here)*
+
+![VirtualFruitSlashGame2025-10-1021-43-26-ezgif com-video-cutter](https://github.com/user-attachments/assets/8ba34c6b-1eeb-43ce-a1e9-357b25483b36)
+vide 2: Demonstrating the main feature Game
 
 ---
 
